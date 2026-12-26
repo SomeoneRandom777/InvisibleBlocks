@@ -7,14 +7,14 @@
 
 namespace clange_me {
 
-ClangeMeMod &ClangeMeMod::instance() {
-    static ClangeMeMod instance;
+InvisibleBlocksMod &InvisibleBlocksMod::instance() {
+    static InvisibleBlocksMod instance;
     return instance;
 }
 
-ClangeMeMod::ClangeMeMod() : mSelf(*ll::mod::NativeMod::current()) {}
+InvisibleBlocksMod::InvisibleBlocksMod() : mSelf(*ll::mod::NativeMod::current()) {}
 
-bool ClangeMeMod::load() {
+bool InvisibleBlocksMod::load() {
     auto &self = getSelf();
     self.getLogger().debug("Loading...");
 
@@ -56,7 +56,7 @@ bool ClangeMeMod::load() {
     return true;
 }
 
-bool ClangeMeMod::enable() {
+bool InvisibleBlocksMod::enable() {
     auto &self = getSelf();
 
     self.getLogger().debug("Enabling...");
@@ -78,12 +78,12 @@ bool ClangeMeMod::enable() {
     return true;
 }
 
-bool ClangeMeMod::disable() {
+bool InvisibleBlocksMod::disable() {
     getSelf().getLogger().debug("Disabling...");
     return true;
 }
 
-bool ClangeMeMod::unload() {
+bool InvisibleBlocksMod::unload() {
     getSelf().getLogger().debug("Unloading...");
 
     mConfigFile.reset();
