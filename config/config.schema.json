@@ -1,0 +1,37 @@
+{
+  "description": "Configuration for invisible blocks.",
+  "properties": {
+    "enabled": {
+      "default": true,
+      "description": "Activates or disables the effect.",
+      "title": "Enable InvisibleBlocks",
+      "type": "boolean"
+    },
+    "version": {
+      "default": 1,
+      "readOnly": true,
+      "title": "Version",
+      "type": "integer"
+    },
+    "visibleBlocks": {
+      "default": [
+        "minecraft:stone",
+        "minecraft:deepslate",
+        "minecraft:iron_ore",
+        "minecraft:gold_ore",
+        "minecraft:diamond_ore",
+        "minecraft:emerald_ore",
+        "minecraft:coal_ore",
+        "minecraft:ancient_debris"
+      ],
+      "description": "Block identifiers that should remain visible.",
+      "items": {
+        "type": "string"
+      },
+      "title": "Visible Blocks",
+      "type": "array"
+    }
+  },
+  "title": "InvisibleBlocks",
+  "type": "object"
+}
