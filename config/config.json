@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "enabled": true,
+  "visibleBlocks": [
+    "minecraft:stone",
+    "minecraft:deepslate",
+    "minecraft:iron_ore",
+    "minecraft:gold_ore",
+    "minecraft:diamond_ore",
+    "minecraft:emerald_ore",
+    "minecraft:coal_ore",
+    "minecraft:ancient_debris"
+  ]
+}
