@@ -1,3 +1,4 @@
+
 #pragma once
 
 #include <optional>
@@ -8,20 +9,22 @@
 
 namespace clange_me {
 
-class ClangeMeMod {
-  public:
-    static ClangeMeMod &instance();
+class InvisibleBlocksMod {
+public:
+    static InvisibleBlocksMod &instance();
 
-    ClangeMeMod();
+    InvisibleBlocksMod();
 
-    [[nodiscard]] ll::mod::NativeMod &getSelf() const { return mSelf; }
+    [[nodiscard]] ll::mod::NativeMod &getSelf() const {
+        return mSelf;
+    }
 
     bool load();
     bool enable();
     bool disable();
     bool unload();
 
-  private:
+private:
     ll::mod::NativeMod &mSelf;
     ModConfig mConfig;
     std::optional<pl::config::ConfigFile<ModConfig>> mConfigFile;
